@@ -28,18 +28,19 @@
     * À partir d'une phrase complète de LSF, l'outil doit être capable de traduire cette phrase en français.
 * Afficher cette phrase sur le flux vidéo 
     * L'outil doit être capable de retourner les phrases traduites. 
-    * Ces phrases doivent ensuite être affichées sur le flux vidéo par l'outil. Ces phrases traduites suivront un format adapté au type de flux vidéo : sous-titrage en live pour un flux en direct, ou bien transcription, fichier de sous-tires et/ou incrustation pour une vidéo enregistrée.
+    * Ces phrases doivent ensuite être affichées sur le flux vidéo par l'outil. Ces phrases traduites suivront un format adapté au type de flux vidéo : sous-titrage en live pour un flux en direct, ou bien transcription, fichier de sous-titres et/ou incrustation pour une vidéo enregistrée.
 * Prononcer cette phrase en utilisant la synthèse vocale
     * Des modules de l'outil doivent permettre d'entendre les phrases via de la synthèse vocale.
-* Chaque phrase est traduite, retournée et affichée moins de 3 secondes après la fin de la phrase.
+* Chaque phrase est traduite, retournée et affichée moins de trois secondes après la fin de la phrase.
 
 ## Solution modulaire
 * Outil constitué de différents modules
     * L'architecture complète n'est fixée, mais l'outil doit être modulaire.
     * Un même module de traduction doit pouvoir être utilisé avec différentes interfaces graphiques.
-* Compatibilité linux/windows/android
-    * L'outil doit être compatible aussi bien avec des systèmes Unix que Windows. Il doit aussi être compatible avec les téléphones android.
+* Compatibilité Linux/Windows/Android
+    * L'outil doit être compatible aussi bien avec des systèmes Unix que Windows. Il doit aussi être compatible avec les téléphones Android.
 * CLI fourni
     * L'outil doit fournir une interface de type Command Line.
 
-Pour atteindre des résultats optimum, pour les vidéos préenregistrés, les contraintes de temps sont moins strict pour augmenter la fiabilité. L’objectif est de fournir un transcript, un fichier de sous titres (phrases + timing dans la vidéo), la vidéo avec les sous titres incrustés.
+## Addendum
+Dans le cas des vidéos pré-enregistrées, les contraintes de temps seront moins strictes pour augmenter la fiabilité du résultat. Pour rappel, dans le cas d'une vidéo, l’outil doit être capable de fournir une transcription, un fichier de sous-titres (phrases + timing dans la vidéo) et/ou la vidéo avec les sous-titres incrustés.
