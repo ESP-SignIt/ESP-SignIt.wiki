@@ -20,6 +20,6 @@
 ### Lien utiles/Outils utilisés
 
  - 📡 Communication : Teams (lien fourni en interne)
- - 📚 Recherches : Sur le Github (branche recherche/documentation)
+ - 📚 Recherches : [Sur le github](https://github.com/EpitechMscProPromo2025/T-ESP-800-project_esp800-56335-TLS-SignIt/tree/recherche/documentation/Etat%20de%20l'art)
  - 👷 Cahier des charges : [Lien vers le gamma](https://gamma.app/docs/Cahier-des-charges-SIGNIT--v32fih8z8v0gjkr)
  - ⚙️ Outil MediaPipe : [Lien vers mediapipe](https://mediapipe-studio.webapps.google.com/home)
