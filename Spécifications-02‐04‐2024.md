@@ -37,7 +37,8 @@ L'outil doit être capable, à partir d'une suite de signes, d'identifier une ph
 À partir d'une phrase complète de LSF, l'outil doit être capable de traduire cette phrase en français.
 
 ### Afficher cette phrase sur le flux vidéo 
-L'outil doit être capable de retourner les phrases traduites. 
+L'outil doit être capable de retourner les phrases traduites.
+
 Ces phrases doivent ensuite être affichées sur le flux vidéo par l'outil. Ces phrases traduites suivront un format adapté au type de flux vidéo : sous-titrage en live pour un flux en direct, ou bien transcription, fichier de sous-titres et/ou incrustation pour une vidéo enregistrée.
 
 ### Prononcer cette phrase en utilisant la synthèse vocale
