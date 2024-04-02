@@ -23,7 +23,7 @@ L'outil doit être capable de reconnaitre une série de signes de la LSF réalis
 Les signes représentant l'alphabet et les nombres doivent être reconnus et traités de façon différenciée, étant différent de signes représentant directement des mots.
 
 ### Fiabilité de TBD%
-L'outil doit reconnaitre avec succès au moins 90% des signes réalisés par l'orateur. _Cible arbitraire, à redéfinir à partir des POC et benchmarks qui seront réalisés._
+L'outil doit reconnaitre avec succès au moins 90% des signes réalisés par l'orateur. _Jeu de test à fixer, et définir à partir des POC et benchmarks qui seront réalisés._
 
 ### Chaque signe doit être identifié moins d’une seconde après sa réalisation
 L'outil doit être capable de reconnaitre des signes rapidement, en particulier dans un contexte de flux vidéo en direct. La reconnaissance du signe est une étape nécessaire à la compréhension et traduction des phrases, il faut donc que cette étape soit réalisée rapidement pour permettre une traduction réactive.
