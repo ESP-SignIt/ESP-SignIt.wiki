@@ -45,7 +45,7 @@ Cette fonctionnalité se concentre sur la conception de l'interface utilisateur 
 
  - 📡 Communication : Teams (lien fourni en interne)
  - 📚 Recherches : [Sur le github](https://github.com/EpitechMscProPromo2025/T-ESP-800-project_esp800-56335-TLS-SignIt/tree/recherche/documentation/Etat%20de%20l'art)
- - 👷 Cahier des charges : [Lien vers le gamma](https://gamma.app/docs/Cahier-des-charges-SIGNIT--v32fih8z8v0gjkr)
+ - 👷 Cahier des charges : [Lien vers le gamma](https://gamma.app/docs/Cahier-des-charges-SIGNIT--v32fih8z8v0gjkr) | [Lien vers les spécifications](https://github.com/EpitechMscProPromo2025/T-ESP-800-project_esp800-56335-TLS-SignIt/wiki/Sp%C3%A9cifications-02%E2%80%9004%E2%80%902024)
  - ⚙️ Outil MediaPipe : [Lien vers mediapipe](https://mediapipe-studio.webapps.google.com/home)
 
 ## Méthodologie de projet
