@@ -22,7 +22,7 @@ L'outil doit être capable de reconnaitre une série de signes de la LSF réalis
 ### Différencier les signes ‘alphabet et nombre’ 
 Les signes représentant l'alphabet et les nombres doivent être reconnus et traités de façon différenciée, étant différent de signes représentant directement des mots.
 
-### Fiabilité de 90%
+### Fiabilité de TBD%
 L'outil doit reconnaitre avec succès au moins 90% des signes réalisés par l'orateur. _Cible arbitraire, à redéfinir à partir des POC et benchmarks qui seront réalisés._
 
 ### Chaque signe doit être identifié moins d’une seconde après sa réalisation
