@@ -33,28 +33,3 @@ Utilisation de GitHub Project pour suivre le flux de travail des tâches :
     Fusionner les Pull Requests : Lorsqu'une pull request est approuvée et testée avec succès, fusionnez-la et déplacez la carte dans la colonne "Terminé".
 
 
-### Exemple de Configuration
-
-Voici un exemple de configuration de GitHub Project pour un projet utilisant une architecture de microservices :
-
-
-
-- À Faire
-  - [Issue #1] Ajouter authentification aux services d'utilisateur
-  - [Issue #2] Implémenter le service de facturation
-  - [Pull Request #5] Correction de bug dans le service de paiement
-
-- En Cours
-  - [Pull Request #7] Nouvelle fonctionnalité dans le service de commande
-  - [Issue #10] Optimisation de la base de données des utilisateurs
-
-- En Attente de Relecture
-  - [Pull Request #8] Refactorisation du service de notification
-
-- En Test
-  - [Pull Request #9] Intégration du service de livraison avec le service de commande
-
-- Terminé
-  - [Pull Request #6] Ajout de la gestion des utilisateurs
-  - [Issue #3] Configuration du service de configuration
-
