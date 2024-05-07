@@ -4,11 +4,17 @@ Un GitHub Project est un outil puissant pour organiser et suivre les tâches, le
 
 Nous organisons le projet en utilisant des colonnes qui représentent les étapes du processus de développement. Voici une organisation typique des colonnes:
 
-    À Faire : Nouvelles tâches ou fonctionnalités qui doivent être traitées.
-    En Cours : Tâches actuellement en cours de développement ou de test.
-    En Attente de Relecture : Tâches qui ont été terminées et qui attendent une revue de code.
-    En Test : Tâches en attente de tests ou en cours de test.
-    Terminé : Tâches complétées et prêtes à être fusionnées ou déployées.
+      Refinement : Cette colonne est utilisée pour les tâches qui nécessitent plus de détails ou de clarifications avant d'être planifiées ou travaillées. Les tâches peuvent être ajoutées ici lorsqu'elles sont encore vagues ou nécessitent une discussion supplémentaire.
+
+    Backlog : La colonne Backlog est utilisée pour stocker toutes les tâches planifiées mais non encore attribuées pour le développement. Ces tâches sont prêtes à être travaillées mais n'ont pas encore été affectées à un membre de l'équipe.
+
+    Ready : Les tâches qui sont prêtes à être travaillées sont déplacées dans cette colonne. Cela signifie que les détails sont clairs, et elles sont attribuées à un membre de l'équipe pour le développement.
+
+    In Progress : Les tâches qui sont actuellement en cours de développement sont déplacées dans cette colonne. Cela indique que le travail est en cours et qu'un membre de l'équipe est activement engagé dessus.
+
+    In Review : Après avoir terminé le développement, les tâches sont déplacées dans cette colonne pour être révisées par d'autres membres de l'équipe. Cela inclut souvent la revue de code, les tests et les validations.
+
+    Done : Une fois qu'une tâche a été entièrement complétée et validée, elle est déplacée dans cette colonne pour indiquer qu'elle est terminée.
 
 ### Cartes
 
