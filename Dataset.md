@@ -5,7 +5,7 @@ Cette page contient les informations relatives aux différents dataset à consti
 Quatre sources fiables ont été identifiées pour la constitution du dataset. Il s'agit des 4 dictionnaires LSF en ligne suivants : 
 * [Le Dico Elix](https://dico.elix-lsf.fr/)
 * [LSF Plus](https://www.lsfplus.fr/dico)
-* [Sématos.eu](https://www.sematos.eu/lsf.html)
+* [Sématos](https://www.sematos.eu/lsf.html)
 * [Dico PLUS lsf](https://www.dicoplus.fr/)
 
 Tous ces dictionnaires proposent des vidéos pour leurs mots. Ces vidéos serviront à constituer notre dataset.
