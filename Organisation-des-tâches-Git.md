@@ -37,7 +37,7 @@ Utilisation de GitHub Project pour suivre le flux de travail des tâches :
 
 Voici un exemple de configuration de GitHub Project pour un projet utilisant une architecture de microservices :
 
-markdown
+
 
 - À Faire
   - [Issue #1] Ajouter authentification aux services d'utilisateur
