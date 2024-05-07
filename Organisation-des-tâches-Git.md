@@ -38,4 +38,39 @@ Utilisation de GitHub Project pour suivre le flux de travail des tâches :
     Tests : Déplacez les cartes dans la colonne "En Test" lorsqu'une pull request est prête à être testée.
     Fusionner les Pull Requests : Lorsqu'une pull request est approuvée et testée avec succès, fusionnez-la et déplacez la carte dans la colonne "Terminé".
 
+## Norme de commit
+Les mots clés ”DOIT” (“MUST”), “NE DOIT PAS” (“MUST NOT”), “REQUIS”
+(“REQUIRED”), “NE DOIT” (“SHALL”), “NE DOIT PAS” (“SHALL NOT”), “NE DEVRAIT”
+(“SHOULD”), “NE DEVRAIT PAS” (“SHOULD NOT”), “RECOMMANDÉ” (“RECOMMENDED”),
+“PEUT” (“MAY”), et “FACULTATIF” (“OPTIONAL”) dans ce document doivent être interprétés
+comme décrit dans RFC 2119.
+1. Les commits DOIT être préfixés par un type, qui consiste en un nom, feature, fix, etc.,
+suivi d’un côlon et d’un espace.
+2. Le type feature DOIT être utilisé lorsqu’un commit ajoute une nouvelle fonctionnalité à
+votre application. ou bibliothèque.
+3. Le type fix DOIT être utilisé lorsqu’un commit représente un correctif pour votre
+application.
+4. Un scope facultative PEUT être fournie après un type. Un scope est une phrase décrivant
+une section du code encadrée par des parenthèses, par exemple, fix (analyseur)):
+5. Une description DOIT suivre immédiatement le préfixe type/scope. La description est une
+brève description des modifications du code, par exemple, fix: bug feature loading screen.
+6. Un texte plus long PEUT être fourni après la description courte, fournissant des
+informations contextuelles supplémentaires sur les modifications du code. Le texte DOIT
+commencer par une ligne vide après la description.
+7. Un pied de page PEUT être fourni une ligne vierge après le texte (ou après la description si
+le texte manque). Le pied de page DEVRAIT contenir des références de problèmes
+supplémentaires concernant les modifications du code (telles que les problèmes qu’il
+corrige, par exemple, Fixes #13).
+8. Les changements de rupture DOIVENT être indiqués au tout début du pied de page ou de la
+section du corps de texte d’un commit. Un changement radical DOIT être dans le texte en
+majuscule BREAKING CHANGE, suivi de deux points et d’un espace.
+9. Une description DOIT être fournie après le «BREAKING CHANGE:», décrivant la
+modification de l’API, par exemple, BREAKING CHANGE: environment variables now take
+precedence over config files
+10.Le pied de page NE DOIT contenir que «BREAKING CHANGE», des liens externes, des
+références de publication et d’autres méta-informations.
+11.Des types autres que feature et fix PEUVENT être utilisés dans vos messages de
+commit.
+12.Tous les commits DOIVENT être rédigé en anglais.
 
+liens vers le unboarding kit : https://github.com/EpitechMscProPromo2025/T-ESP-800-project_esp800-56335-TLS-SignIt/wiki/OnBoarding
