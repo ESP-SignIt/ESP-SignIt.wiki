@@ -26,7 +26,7 @@ Pour les tâches qui n'ont pas encore été traitées, créer des cartes qui rep
 
 ### Pull Requests
 
-Pour les pull requests en cours, créer des cartes qui représentent les pull requests ouvertes. Ces cartes doivent être déplacées dans les différentes colonnes en fonction de leur état .
+Pour les pull requests en cours, créer des cartes qui représentent lesissues . Ces cartes doivent être déplacées dans les différentes colonnes en fonction de leur état .
 
 ### Flux de Travail
 
