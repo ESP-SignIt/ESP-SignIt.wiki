@@ -1,47 +1,60 @@
-## Organisation des Tâches Git
+Un GitHub Project est un outil puissant pour organiser et suivre les tâches, les fonctionnalités et les correctifs dans un projet GitHub. Il offre une interface visuelle pour gérer les flux de travail, suivre les progrès et collaborer efficacement.
 
-L'organisation des tâches Git est cruciale pour un développement efficace et collaboratif. Cette documentation décrit une approche standard pour organiser les tâches dans notre dépôt Git, en utilisant des branches et des issues GitHub.
+### Colonnes
 
-### Branches Git
+Nous organisons le projet en utilisant des colonnes qui représentent les étapes du processus de développement. Voici une organisation typique des colonnes:
 
-Nous utilisons les branches Git  pour isoler le travail en cours et pour permettre une gestion plus flexible des fonctionnalités, correctifs et autres tâches de développement.
+    À Faire : Nouvelles tâches ou fonctionnalités qui doivent être traitées.
+    En Cours : Tâches actuellement en cours de développement ou de test.
+    En Attente de Relecture : Tâches qui ont été terminées et qui attendent une revue de code.
+    En Test : Tâches en attente de tests ou en cours de test.
+    Terminé : Tâches complétées et prêtes à être fusionnées ou déployées.
 
-### Branches Principales
+### Cartes
 
-    main: Branche principale du dépôt, toujours prête à être déployée en production. Ne doit pas contenir de code en cours de développement.
-    develop : Branche de développement, où les fonctionnalités en cours de développement sont fusionnées. Cette branche peut être considérée comme une version de développement de l'application.
+À l'intérieur de chaque colonne, nous utilisons des cartes pour représenter les tâches individuelles. Chaque carte représente une issue GitHub ou une pull request.
 
-### Branches de Fonctionnalités
+### Tâches
 
-Pour chaque nouvelle fonctionnalité ou tâche de développement, une nouvelle branche doit être créée à partir de develop. Ces branches suivent généralement une convention de nommage claire pour identifier la fonctionnalité.
+Pour les tâches qui n'ont pas encore été traitées, créer des cartes qui représentent les issues GitHub correspondantes. Possibilité également d'ajouter des descriptions et des labels pour plus de clarté.
 
-Exemple : feature/nouvelle-fonctionnalite
+### Pull Requests
 
-### Branches de Correctifs
+Pour les pull requests en cours, créer des cartes qui représentent les pull requests ouvertes. Ces cartes doivent être déplacées dans les différentes colonnes en fonction de leur état (en attente de relecture, en test, etc.).
 
-Pour les correctifs de bugs ou autres ajustements, une branche spécifique est créée à partir de develop ou de la branche concernée. Ces branches peuvent suivre une convention de nommage similaire à celle des fonctionnalités.
+### Flux de Travail
 
-Exemple : bugfix/correction-bug
+Utilisation de GitHub Project pour suivre le flux de travail des tâches :
 
-### Issues GitHub
+    Ajouter des Tâches : Créez des nouvelles cartes dans la colonne "À Faire" pour chaque nouvelle tâche ou fonctionnalité.
+    Attribuer des Tâches : Les membres de l'équipe peuvent se voir attribuer des tâches en déplaçant les cartes dans la colonne "En Cours".
+    Revues de Code : Déplacez les cartes dans la colonne "En Attente de Relecture" lorsqu'une pull request est ouverte et en attente de revue.
+    Tests : Déplacez les cartes dans la colonne "En Test" lorsqu'une pull request est prête à être testée.
+    Fusionner les Pull Requests : Lorsqu'une pull request est approuvée et testée avec succès, fusionnez-la et déplacez la carte dans la colonne "Terminé".
 
-GitHub Issues est un outil de suivi des problèmes intégré dans GitHub. Il est utile pour documenter, discuter et suivre les tâches, les bogues et les améliorations du code.
 
-### Création d'Issues
+### Exemple de Configuration
 
-Chaque nouvelle fonctionnalité, correctif de bogue ou amélioration devrait être associé à une issue. Ces issues doivent être claires, concises et fournir des détails sur le problème à résoudre ou la fonctionnalité à implémenter.
+Voici un exemple de configuration de GitHub Project pour un projet utilisant une architecture de microservices :
 
-### Association des Commits aux Issues
+markdown
 
-Chaque commit doit être associé à une issue GitHub. Cela facilite la traçabilité du code et permet de comprendre rapidement pourquoi un certain changement a été effectué.
+- À Faire
+  - [Issue #1] Ajouter authentification aux services d'utilisateur
+  - [Issue #2] Implémenter le service de facturation
+  - [Pull Request #5] Correction de bug dans le service de paiement
 
-### Utilisation des Labels
+- En Cours
+  - [Pull Request #7] Nouvelle fonctionnalité dans le service de commande
+  - [Issue #10] Optimisation de la base de données des utilisateurs
 
-GitHub permet l'utilisation de labels pour organiser et filtrer les issues. Des labels peuvent être utilisés pour indiquer la priorité, le type de tâche, le statut, etc.
+- En Attente de Relecture
+  - [Pull Request #8] Refactorisation du service de notification
 
-Exemple :
+- En Test
+  - [Pull Request #9] Intégration du service de livraison avec le service de commande
 
-    bug : pour les problèmes signalés
-    enhancement : pour les améliorations
-    priority: high : pour les problèmes critiques
-    status: in progress : pour les tâches en cours
+- Terminé
+  - [Pull Request #6] Ajout de la gestion des utilisateurs
+  - [Issue #3] Configuration du service de configuration
+
