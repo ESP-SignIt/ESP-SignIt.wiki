@@ -1,4 +1,4 @@
-Organisation des Tâches Git
+## Organisation des Tâches Git
 
 L'organisation des tâches Git est cruciale pour un développement efficace et collaboratif. Cette documentation décrit une approche standard pour organiser les tâches dans un dépôt Git, en utilisant des branches et des issues GitHub.
 Branches Git
