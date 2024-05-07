@@ -4,7 +4,7 @@ Un GitHub Project est un outil puissant pour organiser et suivre les tâches, le
 
 Nous organisons le projet en utilisant des colonnes qui représentent les étapes du processus de développement. Voici une organisation typique des colonnes:
 
-      Refinement : Cette colonne est utilisée pour les tâches qui nécessitent plus de détails ou de clarifications avant d'être planifiées ou travaillées. Les tâches peuvent être ajoutées ici lorsqu'elles sont encore vagues ou nécessitent une discussion supplémentaire.
+    Refinement : Cette colonne est utilisée pour les tâches qui nécessitent plus de détails ou de clarifications avant d'être planifiées ou travaillées. Les tâches peuvent être ajoutées ici lorsqu'elles sont encore vagues ou nécessitent une discussion supplémentaire.
 
     Backlog : La colonne Backlog est utilisée pour stocker toutes les tâches planifiées mais non encore attribuées pour le développement. Ces tâches sont prêtes à être travaillées mais n'ont pas encore été affectées à un membre de l'équipe.
 
@@ -26,7 +26,7 @@ Pour les tâches qui n'ont pas encore été traitées, créer des cartes qui rep
 
 ### Pull Requests
 
-Pour les pull requests en cours, créer des cartes qui représentent les pull requests ouvertes. Ces cartes doivent être déplacées dans les différentes colonnes en fonction de leur état (en attente de relecture, en test, etc.).
+Pour les pull requests en cours, créer des cartes qui représentent les pull requests ouvertes. Ces cartes doivent être déplacées dans les différentes colonnes en fonction de leur état .
 
 ### Flux de Travail
 
