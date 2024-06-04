@@ -65,3 +65,8 @@ Le détail des contenus des rendus est présent dans le [gamma](https://gamma.ap
  - 📅 Une réunion par semaine le mardi à 14h00
  - 🎯 Chaque réunion à un ordre qui est acté lors de la réunion précédente
  - 📄 Chaque réunion donne lieu à un rapport de réunion recensant l'ensemble des points abordés
+
+## Organisation externe
+
+ - :date: Un follow-up tout les premiers mardi du mois
+
