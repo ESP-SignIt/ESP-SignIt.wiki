@@ -32,14 +32,14 @@ Cette fonctionnalité se concentre sur la conception de l'interface utilisateur 
 
 ## Membres du projet
 
- - GINISTY Pierre
- - GAILLET Aïmane
- - HAMDA Salsabil
- - ROSSO Romain
- - LOUCIF Inasse
- - OUKZIZ Salma
- - VIENNE Killian
- - TOMIETTO Vincent
+ - GINISTY Pierre   (pierre.ginisty@epitech.eu)
+ - GAILLET Aïmane   (aimane.gaillet@epitech.eu)
+ - HAMDA Salsabil   (salsabil.hamda@epitech.eu)
+ - ROSSO Romain     (romain.rosso@epitech.eu)
+ - LOUCIF Inasse    (inasse.loucif@epitech.eu)
+ - OUKZIZ Salma     (salma.oukziz@epitech.eu)
+ - VIENNE Killian   (killian.vienne@epitech.eu)
+ - TOMIETTO Vincent (vincent.tomietto@epitech.eu)
 
 ## Lien utiles/Outils utilisés
 
