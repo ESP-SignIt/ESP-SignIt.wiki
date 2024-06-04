@@ -68,5 +68,6 @@ Le détail des contenus des rendus est présent dans le [gamma](https://gamma.ap
 
 ## Organisation externe
 
- - :date: Un follow-up tout les premiers mardi du mois
+ - :date: Un follow-up tout les premiers mardi du mois 
+ - 📄 Chaque follow-up donne lui aussi lieu à un rapport de réunion recensant l'ensemble des points abordés
 
