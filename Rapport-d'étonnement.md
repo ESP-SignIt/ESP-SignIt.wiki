@@ -1,0 +1,1 @@
+https://www.manager-go.com/ressources-humaines/le-rapport-d-etonnement.htm#:~:text=un%20nouveau%20salari%C3%A9-,Qu'est%2Dce%20qu'un%20rapport%20d'%C3%A9tonnement,pages%20sur%20un%20format%20papier.
