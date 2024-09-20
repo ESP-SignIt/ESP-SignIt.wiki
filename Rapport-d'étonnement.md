@@ -5,27 +5,27 @@
 **Date d’arrivée dans l’équipe :**  
 **Date du rapport :**  
 
-## 1. Accueil et intégration :
+## Accueil et intégration :
 
 Comment as-tu vécu ton intégration dans cette nouvelle équipe par rapport à ton ancienne expérience ?  
 *(Points positifs ou axes d’amélioration)*
 
-## 2. Organisation du travail :
+## Organisation du travail :
 
 Quelle différence as-tu remarqué dans la manière dont le travail est organisé ici par rapport à ton ancienne équipe ?  
 *(Ce qui fonctionne mieux ou moins bien)*
 
-## 3. Collaboration et ambiance :
+## Collaboration et ambiance :
 
 Comment comparerais-tu l’ambiance et la collaboration entre les membres de cette équipe et celle de ton ancienne équipe ?  
 *(Ce qui te plaît ou te dérange)*
 
-## 4. Communication :
+## Communication :
 
 La communication au sein de cette équipe est-elle différente de ce que tu as connu auparavant ? Si oui, en quoi ?  
 *(Facilité d’échanges, clarté des consignes, etc.)*
 
-## 5. Suggestions :
+## Suggestions :
 
 As-tu des suggestions basées sur ton ancienne expérience pour améliorer l’organisation, l’ambiance ou la collaboration dans cette équipe ?
 
