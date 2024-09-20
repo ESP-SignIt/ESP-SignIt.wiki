@@ -4,9 +4,9 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
 2 types de rapports existent actuellement :
 - Les rapports de Follow-Up / Key-Note
 - Les rapports en interne
-
+***
 ## Rapport de Réunion Follow-Up / Key-note
-
+***
 ## Rapport de Réunion en interne
 
 ### Réunion Jeudi 19 septembre 2024 à 14h00
@@ -21,29 +21,29 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
 | Dataset en photo swap (anglais vers français) | Pierre, Inasse & Aïmane | Pas fait |
 | Changer le modèle anglais pour le manipuler avec notre dataset | Salsabil, Salma & Vincent | Pas fait |
 
+pour Demain (vendredi 20 septembre 2024) :
+Rapport d’étonnement & KPI,
+
  KPI :
    4 Examples :
-	- Kpi de coût → temps général estimé sur les tickets vs le temps estimé du projet
-        - Kpi de délai → Comptabilisé entre l’estimation du temps pour un ticket vs le temps réel
-	- Kpi de productivité → % du Nb de lettres de l’alphabet
-        - Kpi de performance → précision, traitement, fiabilité (l’écart entre la valeurs réel et théorique)
+- Kpi de coût → temps général estimé sur les tickets vs le temps estimé du projet
+- Kpi de délai → Comptabilisé entre l’estimation du temps pour un ticket vs le temps réel
+- Kpi de productivité → % du Nb de lettres de l’alphabet
+- Kpi de performance → précision, traitement, fiabilité (l’écart entre la valeurs réel et théorique)
  
    Falcutatif :
-	- Kpi de qualité (liée à la performance) → Nb de signe capable par minutes/durée de temps
+- Kpi de qualité (liée à la performance) → Nb de signe capable par minutes/durée de temps
  
  
 pour la KPI de délai, il faut s’intéresser a la précision des estimations, regardé combien de temps il reste entre le temps estimé et le temps réel,
-scope :
-	- précision : écart entre l’estimation et le temps réel → Ticket Déjà fermé
-	- Avancement par rapport au projet : quel % du projet déjà fini ?
-	- Marge de manœuvres : sommes temps passé + le temps estimé à comparé au temps qu’il reste.
+Différentes scope :
+- précision : écart entre l’estimation et le temps réel → Ticket Déjà fermé
+- Avancement par rapport au projet : quel % du projet déjà fini ?
+- Marge de manœuvres : sommes temps passé + le temps estimé à comparé au temps qu’il reste.
  
 Rapport d’étonnement :
 Faire une page vierge afin qu’elle soit remplis par de nouveaux membres intrégrant l’équipe
- 
- 
-Demain (vendredi 20 septembre 2024) :
-Rapport d’étonnement & KPI,
+
  
 Remarque :
 Il faut commencer à dev
