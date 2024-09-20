@@ -11,6 +11,66 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
  <summary><h2>Rapport de Réunion Follow-Up / Key-note</h2></summary>
 
 <details>
+ <summary><h3>Réunion Follow-Up du 6 Février 2024 à 14h00</h3></summary>
+
+tout les premier mardi du mois
+follow up moins formelle
+ 
+schéma sur la modularité de l'outil
+ 
+brique retenu intéressante
+ 
+impacte des enjeux ??
+attendre la fin de la phrase pour la traduction (ex : allemand)
+ 
+ 
+Comme n'est pas dans le scope
+il va falloir être capable de voir plus loin
+ 
+modèle eco & plan de com pas dans les scope
+ 
+registre des risques pas demandé mais bien
+ 
+Les prévision sont à voir quand on auras une bonne Road Map 
+Onboarding kit (une page qui regroupe toute les info de qui s'occupe de quoi... etc, les info importante pour chaque plateforme ex: URL du git trello, notion etc...) / Norme de commit aussi.
+ 
+donner des dates donc avoir les élements pour les donner, on ne sais pas où l'on va mais il va falloir s'engager mal grès tout 
+si on met en agile faut définir les déliveries intermèdiraire ET PIPELINE
+donc pas obliger de faire de l'agile MAIS FAUT EXPLIQUER POURQUOI SINON
+ 
+le cahier des charges faut l'avancé très vite
+il va nous permettre de faire des chiffrages et ainsi nous convaincre que ça va rentrer dans les temps prévus + chiffrage Budget
+ 
+ca serais malin d'avoir un template, charte grapique pour les documents & traces écrites...
+cartouche pour historique de modification / qui ? / pourquoi ?
+ 
+commencé par la road Map pour fixer les idées pour y revenir de ssus
+ 
+<bold>Plan de test : </bold>
+Comment on y arrive ( procédure / mesure )
+Tout ce qui n'est pas testé ( Une quantité représentative )
+ 
+schéma fonctionnel de l'outil
+ 
+test de sécu et confidentialité à mettre de côté
+ 
+test de compatibilité trop flou 
+pareil pour test d'accesibilité
+dire que ce passe t'il si le test pas dans le plan assurance qualité, il seras garant des test.
+ 
+ATTENTION METTRE LA DOC A JOUR SI METHODE AGILE
+ 
+Prochain follow up il faut :
+ 
+- Definition of Done
+- Road Map
+- Cahier des charges / spec fonctionnelles (suffisament developper pour un chiffrage)
+- template de doc
+- un début d'un rapport de recherche
+
+</details>
+
+<details>
  <summary><h3>Réunion Follow-Up du 5 mars 2024 à 14h00</h3></summary>
  
 Rappel des points à aborder depuis l'ancien follow up.
