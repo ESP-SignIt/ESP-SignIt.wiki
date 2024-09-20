@@ -49,20 +49,19 @@ Systématiquement enregistré les jeux de test déroulé tout au long
 <details>
  <summary><h3>Réunion du 11 Juin 2024 à 14h00</h3></summary>
 
-
--estimation de temps : insertion test ? Si oui (sur tests fonctionnels), combien de temps en %.
--Chiffrage gestion de project
--rétroactivité des tâches (ex: gestion de projet)
--Indiquer pourquoi le projet est bien (revendre le projet)
--fiche de poste maj : need to change : senior -> junior
--faire une ficher avec les dates (format pdf) de manière chronologique
--chiffrage sur le poc
--finir le périmètre de project (s'engager sur ce qu'on va pouvoir signer à la fin, etc ...)
--need commit (like real one).
--mettre à jour les différents documents
--PAQ : maj : add chaque mission de chaque membre + comment gérer les tickets + comment gérer les deliveries
--finir definition of done | pbs => wps => features => requirements
--coût hardware (estimation non importante, mais necessaire)
+- estimation de temps : insertion test ? Si oui (sur tests fonctionnels), combien de temps en %.
+- Chiffrage gestion de project
+- rétroactivité des tâches (ex: gestion de projet)
+- Indiquer pourquoi le projet est bien (revendre le projet)
+- fiche de poste maj : need to change : senior -> junior
+- faire une ficher avec les dates (format pdf) de manière chronologique
+- chiffrage sur le poc
+- finir le périmètre de project (s'engager sur ce qu'on va pouvoir signer à la fin, etc ...)
+- need commit (like real one).
+- mettre à jour les différents documents
+- PAQ : maj : add chaque mission de chaque membre + comment gérer les tickets + comment gérer les deliveries
+- finir definition of done | pbs => wps => features => requirements
+- coût hardware (estimation non importante, mais necessaire)
 
 
 | Tâches                                                                                     | Responsables           |
