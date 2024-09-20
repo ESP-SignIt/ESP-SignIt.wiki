@@ -11,7 +11,7 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
  <summary><h2>Rapport de Réunion Follow-Up / Key-note</h2></summary>
 
 <details>
-  <summary><h3>Réunion Key-note le 17 Juin 2024 à 10h30</h3></summary>
+  <summary><h3>Réunion Key-note du 17 Juin 2024 à 10h30</h3></summary>
 
 Clarifier la méthode de travail sur le cahier des charges
 
@@ -47,7 +47,45 @@ Systématiquement enregistré les jeux de test déroulé tout au long
   <summary><h2>Rapport de Réunion en interne</h2></summary> 
 
 <details>
-  <summary><h3>Réunion 9 Juillet 2024 à 14h00</h3></summary>
+ <summary><h3>Réunion du 11 Juin 2024 à 14h00</h3></summary>
+
+
+-estimation de temps : insertion test ? Si oui (sur tests fonctionnels), combien de temps en %.
+-Chiffrage gestion de project
+-rétroactivité des tâches (ex: gestion de projet)
+-Indiquer pourquoi le projet est bien (revendre le projet)
+-fiche de poste maj : need to change : senior -> junior
+-faire une ficher avec les dates (format pdf) de manière chronologique
+-chiffrage sur le poc
+-finir le périmètre de project (s'engager sur ce qu'on va pouvoir signer à la fin, etc ...)
+-need commit (like real one).
+-mettre à jour les différents documents
+-PAQ : maj : add chaque mission de chaque membre + comment gérer les tickets + comment gérer les deliveries
+-finir definition of done | pbs => wps => features => requirements
+-coût hardware (estimation non importante, mais necessaire)
+
+
+| Tâches                                                                                     | Responsables           |
+|---------------------------------------------------------------------------------------------|------------------------|
+| Indiquer pourquoi le projet est bien (revendre le projet)                                   | Romain                 |
+| Finir le périmètre de projet (s'engager sur ce qu'on va pouvoir délivrer à la fin, etc...)   | Romain                 |
+| Faire une fiche avec les dates (format PDF) de manière chronologique                        | Pierre                 |
+| Rétroactivité des tâches (ex: gestion de projet)                                            | Pierre                 |
+| Finir Definition of Done (DoD)                                                              | Vincent / Salsabil      |
+| Problèmes => Work Packages (WPs) => Features => Requirements                                | Vincent / Salsabil      |
+| Coût hardware (estimation non importante, mais nécessaire)                                  | Aïmane                 |
+| Plan Assurance Qualité (PAQ) : mise à jour (ajouter chaque mission de chaque membre)        | Aïmane                 |
+| Plan Assurance Qualité : comment gérer les tickets et les livraisons                        | Aïmane                 |
+| Mise à jour de la fiche de poste : besoin de changer de senior -> junior                    | Inasse                 |
+| Chiffrage gestion de projet                                                                 | Inasse                 |
+| Vendre le projet dans la fiche de poste + utilité de chaque poste                           | Inasse                 |
+| Estimation de temps : insertion des tests fonctionnels ? Combien de temps en %              | Salma / Killian         |
+| Chiffrage sur le Proof of Concept (PoC)                                                     | Salma / Killian         |
+
+</details>
+
+<details>
+  <summary><h3>Réunion du 9 Juillet 2024 à 14h00</h3></summary>
 
 <strong>Clarifier la partie IA du projet :</strong>
 
@@ -62,7 +100,7 @@ le travail d'organisation est à maintenir
 
 </details>
 <details>
-  <summary><h3>Réunion Jeudi 19 septembre 2024 à 14h00</h3></summary>
+  <summary><h3>Réunion du Jeudi 19 septembre 2024 à 14h00</h3></summary>
 
 |   Résumé des tâches décrites à la précédente réunion   |   Responsable(s)   |   Statut   |
 |---|---|---|
