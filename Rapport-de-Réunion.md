@@ -5,7 +5,39 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
 - Les rapports de Follow-Up / Key-Note
 - Les rapports en interne
 ***
-## Rapport de Réunion Follow-Up / Key-note
+<details>
+ <summary><h2>Rapport de Réunion Follow-Up / Key-note</h2></summary>
+
+<details>
+  <summary><h3>Réunion Key-note le 17 Juin 2024 à 10h30</h3></summary>
+
+Clarifier la méthode de travail sur le cahier des charges
+
+pas de présentation preparé, de diapo pour le client.  ⇒ Présentation fluide et préparé afin d’éviter les attaques du client.
+Mesurer nous même la fiabilité et définir la façons dont la mesure est prise pour une livraison au client.
+Nous devons numéroter toute les spec fonctionnel.
+(Spec à mettre a jour)
+Cartouche a faire pour les spec
+ 
+<bold>matrice des riques :</bold>
+il n'est pas un risque de ne pas savoir coder
+Les risques sont donc qql chose d’extérieur au projet / équipiers.
+Probabilités / Impact (sous format graphique) (proba en x, impact en y) ⇒ permet une meilleure visibilité que la matrice des risques cela permet d’établir les solutions à mettre en place afin de réduire les risques.
+ 
+<bold>Plans assurance Qualité :</bold>
+Faire un cartouche
+mettre un lien sur le PBS pour les spec
+test de charges / stresses ⇒ très consommateur de ressources et de temps. Peut être pas la possibilité matériel de le faire (ex : on veut lancer 20 vidéo alors il faut 20 machines)
+ 
+combien de jour avant la fin du projet de manière précise avec une courbe d’avance se mettant a jour tout les jours par exemple
+ 
+améliorer la clarté des normes de commit.
+
+Prochain follow up ⇒ Belle courbe pour voir on en est dans l’évolution de l’avance/retard du projet
+ 
+Systématiquement enregistré les jeux de test déroulé tout au long
+</details>
+</details>
 ***
 <details>
   <summary><h2>Rapport de Réunion en interne</h2></summary> 
