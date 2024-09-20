@@ -13,7 +13,7 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
 <details>
   <summary><h3>Réunion 9 Juillet 2024 à 14h00</h3></summary>
 
-#### Clarifier la partie IA du projet :
+<strong>Clarifier la partie IA du projet :</strong>
 
 - refaire le data set
 - modèle d'IA avec data set en anglais déjà fonctionnel mais fonctionne en API => il faudrait le refaire en local ou alors en scrappant les photos images sur internet
@@ -43,7 +43,7 @@ Pour demain (vendredi 20 septembre 2024)
 Rapport d’étonnement & KPI,
 /!\
 
-#### KPI :
+<strong>KPI :</strong>
    4 Examples :
 - Kpi de coût → temps général estimé sur les tickets vs le temps estimé du projet
 - Kpi de délai → Comptabilisé entre l’estimation du temps pour un ticket vs le temps réel
@@ -61,11 +61,11 @@ Différentes scope :
 - Marge de manœuvres : sommes temps passé + le temps estimé à comparé au temps qu’il reste.
  
 
-#### Rapport d’étonnement :
+<strong>Rapport d’étonnement :</strong>
 Créer une page vierge destinée à être complétée par les nouveaux membres rejoignant l’équipe, afin de recueillir leurs retours sur l'organisation mise en place et faciliter au maximum leur intégration.
 
  
-#### Remarque :
+<strong>Remarque :</strong>
 Il faut commencer à dev
 </details>
 </details>
