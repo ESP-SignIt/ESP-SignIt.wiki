@@ -9,7 +9,22 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
 ***
 ## Rapport de Réunion en interne
 
-### Réunion Jeudi 19 septembre 2024 à 14h00
+<details>
+  <summary><strong>Réunion 9 Juillet 2024 à 14h00</strong></summary>
+#### Clarifier la partie IA du projet :
+
+- refaire le data set
+- modèle d'ia avec data set en anglais déjà fonctionnel mais fonctionne en API => il faudrait le refaire en local ou alors en scrappant les photos images sur internet
+
+maquette, ux, visuelle a penser
+Avoir un Power Point client préparé au fur et a mesure
+
+Remarque :
+le travail d'organisation est à maintenir
+
+</details>
+<details>
+  <summary><strong>Réunion Jeudi 19 septembre 2024 à 14h00</strong></summary>
 
 |   Résumé des tâches décrites à la précédente réunion   |   Responsable(s)   |   Statut   |
 |---|---|---|
@@ -49,3 +64,6 @@ Créer une page vierge destinée à être complétée par les nouveaux membres r
  
 #### Remarque :
 Il faut commencer à dev
+</details>
+
+
