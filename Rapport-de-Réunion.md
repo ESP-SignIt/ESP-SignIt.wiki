@@ -11,6 +11,54 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
  <summary><h2>Rapport de Réunion Follow-Up / Key-note</h2></summary>
 
 <details>
+ <summary><h3>Réunion Follow-Up du 7 mai 2024 à 14h20</h3></summary>
+ 
+pas de data set donc "to be done" pour les test
+ 
+</bold>Road map :</bold> 
+estiamation : incertitude sur l'utilsiation de media Pipe -> donc bueaoucp de tache en refinement mais estimé
+ 
+</bold>enveloppe budgétaire</bold> : -> a définir 
+Prendre en compte le calendrier des personnes dans le projet
+ 
+useCase du poc, a quoi il va servir, a quoi il correspond
+    a son issu, qu'es ce qu'on fait, il y a qql à en tiré, un budget, un quadrillage (ex :  avec combien lettre de l'alphabet ça va fonctionner ? etc...)
+ 
+<bold>test unitaire</bold>
+    chaque intégration de feature on déplois tpout les test fonctionnel mais très loin  
+    soit à la fin on déplois tout avant la livraison final mais risqué car trop dangereux
+ 
+Reclarifier le plan qualité
+ 
+livraison intermédiaire -> recherche de l'existant, poc, premier module LSF vers texte 
+PoC
+ 
+ 
+fichier PDF, document, slides ---> un document simple pour le client
+ 
+10 000 mots afin que le projet soit économiquement viable et commerciable
+ 
+Objectif : ???
+ 
+Fiche de poste :
+- on devrais pouvoir recruter 1 ou 2 personnes donc prévoir 3 fiches de poste
+- être prêt avant le mercato
+- faire de vais fiche de poste addressable aux collegues
+- pourquoi notre projet est cool ?
+- Faire de la comm ?
+
+a la keyNote il faut avoir un périmètre bien clarifié pour le poc (temps verbeaux: passé, futur, présent)
+ 
+attention au nombre de commit
+projet plutot bien ficelé
+ 
+2 d'alerte : plan qualité et perimètre à clarifier de qu'es ce qui va fonctionner 
+plus le recrutement.
+ 
+fiche de poste pour le prochain follow up
+</details>
+
+<details>
   <summary><h3>Réunion Key-note du 17 Juin 2024 à 10h30</h3></summary>
 
 Clarifier la méthode de travail sur le cahier des charges
