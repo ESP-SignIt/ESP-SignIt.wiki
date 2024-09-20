@@ -183,6 +183,51 @@ Systématiquement enregistré les jeux de test déroulé tout au long
   <summary><h2>Rapport de Réunion en interne</h2></summary>
 
 <details>
+ <summary><h3>Réunion du 19 Février 2024 à 16h00</h3></summary>
+
+cahier des charges:
+
+A completer sur les points suivants : 
+- spec techniques & fonctionnel
+
+ 
+Solutions :
+GitHub Project avec un repo mirroir
+ 
+ 
+Tâches (imposé par le follow up) :
+ 
+- schéma sur la modularité de l'outil
+- Road Map
+- Onboarding kit (une page qui regroupe toute les info de qui s'occupe de quoi... etc, les info importante pour chaque plateforme ex: URL du git trello, notion etc...) / Norme de commit aussi.
+- Chiffrage Temps + Chiffrage Budget
+- Mettre en place un template (charte graphique) 
+- rapport de recherche
+- une Definition of Done
+ 
+livrable :
+ 
+- Fonctionnel & moche
+- Opti Fonctionnel & beau
+  
+Tâches (Rédaction cahier des charges) :
+    Salsa : Spec technique 
+    Romain : orga du projet
+    Aïmane : Spec technique 
+    Pierre : gestion des risque
+    Inasse : Spé fonctionnel
+    Salma : gestion des risque
+    Vincent : orga du projet
+    Killian : Spé fonctionnel & glossaire
+ 
+Commentaire :
+ 
+    - salsa : "moi, ce que je veux mettre en avant: c'est un cas d'utilisation"
+    - Pierre : "Ça va être hyper dure de quantifié le projet"
+
+</details>
+
+<details>
  <summary><h3>Réunion du 4 mars 2024 à 14h07</h3></summary>
  
 Objectif : Chiffrage
