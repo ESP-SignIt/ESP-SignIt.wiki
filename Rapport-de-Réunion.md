@@ -11,7 +11,7 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
  <summary><h2>Rapport de Réunion Follow-Up / Key-note</h2></summary>
 
 <details>
- <summary><h3>Réunion Follow-Up du 6 Février 2024 à 14h00</h3></summary>
+ <summary><h3>Réunion Follow-Up du 6 Février 2024 à 14h51</h3></summary>
 
 tout les premier mardi du mois
 follow up moins formelle
@@ -71,7 +71,7 @@ Prochain follow up il faut :
 </details>
 
 <details>
- <summary><h3>Réunion Follow-Up du 5 mars 2024 à 14h00</h3></summary>
+ <summary><h3>Réunion Follow-Up du 5 mars 2024 à 16h05</h3></summary>
  
 Rappel des points à aborder depuis l'ancien follow up.
  
@@ -128,7 +128,7 @@ Remarque :
 </details>
 
 <details>
- <summary><h3>Réunion Follow-Up du 2 avril 2024 à 15h00</h3></summary>
+ <summary><h3>Réunion Follow-Up du 2 avril 2024 à 15h53</h3></summary>
  
 on ne peux pas définir un 90% sans jeu de test 
 
@@ -159,7 +159,7 @@ DOCUMENTATION du data set de vidéo.
 </details>
 
 <details>
- <summary><h3>Réunion Follow-Up du 7 mai 2024 à 14h20</h3></summary>
+ <summary><h3>Réunion Follow-Up du 7 mai 2024 à 15h01</h3></summary>
  
 pas de data set donc "to be done" pour les test
  
@@ -207,7 +207,7 @@ fiche de poste pour le prochain follow up
 </details>
 
 <details>
-  <summary><h3>Réunion Key-note du 17 Juin 2024 à 10h30</h3></summary>
+  <summary><h3>Réunion Key-note du 17 Juin 2024 à 11h03</h3></summary>
 
 Clarifier la méthode de travail sur le cahier des charges
 
@@ -243,7 +243,7 @@ Systématiquement enregistré les jeux de test déroulé tout au long
   <summary><h2>Rapport de Réunion en interne</h2></summary>
 
 <details>
- <summary><h3>Réunion du 19 Février 2024 à 16h00</h3></summary>
+ <summary><h3>Réunion du 19 Février 2024 à 17h28</h3></summary>
 
 cahier des charges:
 
@@ -288,7 +288,7 @@ Commentaire :
 </details>
 
 <details>
- <summary><h3>Réunion du 4 mars 2024 à 14h07</h3></summary>
+ <summary><h3>Réunion du 4 mars 2024 à 14h27</h3></summary>
  
 Objectif : Chiffrage
  
@@ -325,7 +325,7 @@ Reste à assigner:
 </details>
 
 <details>
- <summary><h3>Réunion du 11 Juin 2024 à 14h00</h3></summary>
+ <summary><h3>Réunion du 11 Juin 2024 à 14h24</h3></summary>
 
 - estimation de temps : insertion test ? Si oui (sur tests fonctionnels), combien de temps en %.
 - Chiffrage gestion de project
@@ -362,7 +362,7 @@ Reste à assigner:
 </details>
 
 <details>
-  <summary><h3>Réunion du 9 Juillet 2024 à 14h00</h3></summary>
+  <summary><h3>Réunion du 9 Juillet 2024 à 16h02</h3></summary>
 
 <strong>Clarifier la partie IA du projet :</strong>
 
@@ -377,7 +377,7 @@ le travail d'organisation est à maintenir
 
 </details>
 <details>
-  <summary><h3>Réunion du Jeudi 19 septembre 2024 à 14h00</h3></summary>
+  <summary><h3>Réunion du Jeudi 19 septembre 2024 à 15h04</h3></summary>
 
 |   Résumé des tâches décrites à la précédente réunion   |   Responsable(s)   |   Statut   |
 |---|---|---|
