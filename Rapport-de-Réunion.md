@@ -21,10 +21,11 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
 | Dataset en photo swap (anglais vers français) | Pierre, Inasse & Aïmane | Pas fait |
 | Changer le modèle anglais pour le manipuler avec notre dataset | Salsabil, Salma & Vincent | Pas fait |
 
-pour Demain (vendredi 20 septembre 2024) :
+/!\ 
+Pour demain (vendredi 20 septembre 2024)
 Rapport d’étonnement & KPI,
-
- KPI :
+/!\
+#### KPI :
    4 Examples :
 - Kpi de coût → temps général estimé sur les tickets vs le temps estimé du projet
 - Kpi de délai → Comptabilisé entre l’estimation du temps pour un ticket vs le temps réel
@@ -41,9 +42,10 @@ Différentes scope :
 - Avancement par rapport au projet : quel % du projet déjà fini ?
 - Marge de manœuvres : sommes temps passé + le temps estimé à comparé au temps qu’il reste.
  
-Rapport d’étonnement :
-Faire une page vierge afin qu’elle soit remplis par de nouveaux membres intrégrant l’équipe
+
+#### Rapport d’étonnement :
+Créer une page vierge destinée à être complétée par les nouveaux membres rejoignant l’équipe, afin de recueillir leurs retours sur l'organisation mise en place et faciliter au maximum leur intégration.
 
  
-Remarque :
+#### Remarque :
 Il faut commencer à dev
