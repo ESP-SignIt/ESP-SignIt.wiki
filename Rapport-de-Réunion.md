@@ -7,10 +7,12 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
 ***
 ## Rapport de Réunion Follow-Up / Key-note
 ***
-## Rapport de Réunion en interne
+<details>
+  <summary><h2>Rapport de Réunion en interne</h2></summary> 
 
 <details>
   <summary><strong>Réunion 9 Juillet 2024 à 14h00</strong></summary>
+
 #### Clarifier la partie IA du projet :
 
 - refaire le data set
@@ -40,6 +42,7 @@ le travail d'organisation est à maintenir
 Pour demain (vendredi 20 septembre 2024)
 Rapport d’étonnement & KPI,
 /!\
+
 #### KPI :
    4 Examples :
 - Kpi de coût → temps général estimé sur les tickets vs le temps estimé du projet
@@ -65,5 +68,5 @@ Créer une page vierge destinée à être complétée par les nouveaux membres r
 #### Remarque :
 Il faut commencer à dev
 </details>
-
+</details>
 
