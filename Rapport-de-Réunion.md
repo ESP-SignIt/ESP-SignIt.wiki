@@ -11,6 +11,37 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
  <summary><h2>Rapport de Réunion Follow-Up / Key-note</h2></summary>
 
 <details>
+ <summary><h3>Réunion Follow-Up du 2 avril 2024 à 15h00</h3></summary>
+ 
+on ne peux pas définir un 90% sans jeu de test 
+
+-> fiabilité "to be define"
+
+90% sur quel jeu de test ?
+
+sinon le client trouve un jeu de test qui nous est moins favorable
+ 
+Chiffrage -> En cours
+
+arrivé à une granularité assez petite afin de rapidement chiffré une tâche
+
+Ça manque de schéma
+ 
+Chiffrage a faire absolument pour le prochain Follow-up
+ 
+Normes de commit / normes de codage dans le onBoarding Kit
+ 
+Documentation au fûr et a mesure (dit à vincent, valable pour tous !)
+ 
+<bold>pour le prochain follow up :</bold>
+ 
+CHIFFRAGE
+
+DOCUMENTATION du data set de vidéo.
+
+</details>
+
+<details>
  <summary><h3>Réunion Follow-Up du 7 mai 2024 à 14h20</h3></summary>
  
 pas de data set donc "to be done" pour les test
