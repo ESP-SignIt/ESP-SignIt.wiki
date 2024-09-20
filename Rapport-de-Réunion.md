@@ -180,7 +180,44 @@ Systématiquement enregistré les jeux de test déroulé tout au long
 ***
 
 <details>
-  <summary><h2>Rapport de Réunion en interne</h2></summary> 
+  <summary><h2>Rapport de Réunion en interne</h2></summary>
+
+<details>
+ <summary><h3>Réunion du 4 mars 2024 à 14h07</h3></summary>
+ 
+Objectif : Chiffrage
+ 
+- "Un premier de chifrage de combien de temps ca pourrait mettre entre nous propose" Salsa
+- Modèle économique
+- Plusieurs truc à faire aussi important : 
+-> rapport de recherche : déjà fait
+-> Road map
+-> Unboarding kit : -> voir le dispatch (Pierre)
+-> Template de doc : en cours par Romain sera complété par Aîmane
+
+Définir les besoins en cascade ==> Quel tâche en découle de la quelle
+ 
+Definition of Done :
+On a fait la tache -> la cIa passe -> faut'il modifier la doc ? -> la feature s'intègre
+ 
+ 
+Täche par personne :
+ 
+Pierre : On boarding : Réaliastion d'un objet regroupant les documents important a la compréhension 
+Salsa : Definition of Done
+Inasse : 
+Romain : 
+Aîmane : Developper le template de doc (Création logo,typo, etc...)
+Salma : 
+Vincent : 
+Killian :
+ 
+Reste à assigner: 
+- Road Map
+- Chiffrage du temps & Lister les tâches
+- mise en cascade des tâche
+
+</details>
 
 <details>
  <summary><h3>Réunion du 11 Juin 2024 à 14h00</h3></summary>
