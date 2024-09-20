@@ -11,6 +11,63 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
  <summary><h2>Rapport de Réunion Follow-Up / Key-note</h2></summary>
 
 <details>
+ <summary><h3>Réunion Follow-Up du 5 mars 2024 à 14h00</h3></summary>
+ 
+Rappel des points à aborder depuis l'ancien follow up.
+ 
+- Road map 
+- spec fonctionnel
+- cahier des charges
+- Début de rapport de recherche
+ 
+ 
+Rapport de recherche PDF sur le git:
+ 
+- Conclusion ?? 
+(Une étude de l'existant à été mené, quel en est la conclusion ?)
+ 
+Une série d'outil:
+- une série de méthode / d'algorithme
+ 
+Daniel attend les deliveries, par rapport à ce qui est annoncé lors de notre road Map / follow up
+ 
+Spec fonctionnel :
+- Parler des delai d'éxec de l'app sur n'importe quel appareil (ex: "il prendra moins de 5 seconde sur les tel de plus de 5 ans")
+- le client veut payer pour une perf / service spécifique
+ 
+-> les différentes spec fonctionnel serviront a établir les specification détaillés
+ 
+cahier des charges -> perimètre du projet
+ 
+Concernant le mercato
+le premier et 16 juillet pour le mercato : faire des fiches de poste avant le mercato.
+ 
+Concernant le poc
+quand on fait un poc faut que ça apparaise dans la planning, on définis combien de temps on se donne, quels va être le résultat ?
+a l'issus du poc on choisis quel techno utilisé finalement
+ 
+ 
+Au prochain follow up /!\ IMPÉRATIF /!\
+- CHIFFRAGE
+- ROAD MAP
+- clarifier le chiffrage et le road Map et cahier des charges
+- choix des features
+=> qu'es ce qu'on livre ? et Quand ?
+ 
+ 
+la matrice de moscow n'est pas à mettre dans le cahier des charges
+les différents deliveries qui ne sont pas des priorités seront juste des v1, v2, v3, etc...
+ 
+Remarque :
+ 
+    on est pas tous sur la doc, donc il faut certainement commencer et expérimenter le dev, ou un autre poc.
+    - vidéo dico LSF peut rentrer dans Media Pipe ? 
+    - Somme nous capable d'entrainer un modèle ?
+    - 2 ou 3 sur la doc, 1 ou 2 qu'es ce qu'on a comme sources de données sup, et le reste sur : "ces sources de données sont'elle exploitable ?"
+
+</details>
+
+<details>
  <summary><h3>Réunion Follow-Up du 2 avril 2024 à 15h00</h3></summary>
  
 on ne peux pas définir un 90% sans jeu de test 
