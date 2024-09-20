@@ -235,6 +235,29 @@ Prochain follow up ⇒ Belle courbe pour voir on en est dans l’évolution de l
  
 Systématiquement enregistré les jeux de test déroulé tout au long
 </details>
+
+<details>
+ <summary><h3>Réunion Follow-Up du 20 Septembre 2024 de 16h10 à 16h31</h3></summary>
+
+analyse de risque légaux entre 3 et 6 pages
+
+Définir ce qu'on peut mettre en place en fonction de la loi (ni veau RGPDG, commision eeuropéène , juris)
+
+Pas mal de droit en prendre en compte (intellectuel, ...)
+rajouter des disclaimers dans les situations délicates
+
+
+Niveau KPI:
+il faut garder que 3 KPI principales, les autres ne feront qu'aider à comprendres celles-ci
+Il faut que les indicateurs soient cohérents avec la réalité
+
+
+Pour prochain Follow up:
+Viser le rapport
+KPI à présenter et montrer qu'il soient pertinent
+peut être une petite démo si il y a des avancés
+
+</details>
 </details>
 
 ***
