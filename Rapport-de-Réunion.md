@@ -4,7 +4,9 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
 2 types de rapports existent actuellement :
 - Les rapports de Follow-Up / Key-Note
 - Les rapports en interne
+
 ***
+
 <details>
  <summary><h2>Rapport de Réunion Follow-Up / Key-note</h2></summary>
 
@@ -38,7 +40,9 @@ Prochain follow up ⇒ Belle courbe pour voir on en est dans l’évolution de l
 Systématiquement enregistré les jeux de test déroulé tout au long
 </details>
 </details>
+
 ***
+
 <details>
   <summary><h2>Rapport de Réunion en interne</h2></summary> 
 
