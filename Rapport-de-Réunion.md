@@ -9,8 +9,13 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
 
 ## Rapport de Réunion en interne
 
-|   Résumé des tâches décrite a la précédente réunion    |
-|---    |:-:    |:-:    |:-:  |:-:  |:-:  |--:    |
-|   envoyer un message pour le recrutement sur le teams   |   Finir les fiches de postes et les send sur le GitHub   |   Preparer une présentation gamma pour les clients   |   faire le data set et le recoder en UI.   |   Montrer la différence entre l'avancement atm et l'avancement prévu initialement   |   data set en photo swap from anglais to français   |   Changer le modèle anglais pour le manipuler avec notre data set   |
-|   Killian   |   Inasse  |   Romain |   Killian & Romain |   Pierre  |   Pierre & Inasse & Aïmane   |   Salsabil & Salma & Vincent   |
-|   Fait   |   Fait   |   En cours |   Pas fait |   Fait   |   Pas fait   |   Pas fait   |
+|   Résumé des tâches décrites à la précédente réunion   |   Responsable(s)   |   Statut   |
+|---|---|---|
+| Envoyer un message pour le recrutement sur Teams | Killian | Fait |
+| Finir les fiches de postes et les envoyer sur GitHub | Inasse | Fait |
+| Préparer une présentation Gamma pour les clients | Romain | En cours |
+| Faire le dataset et le recoder en UI | Killian & Romain | Pas fait |
+| Montrer la différence entre l'avancement actuel et l'avancement prévu initialement | Pierre | Fait |
+| Dataset en photo swap (anglais vers français) | Pierre, Inasse & Aïmane | Pas fait |
+| Changer le modèle anglais pour le manipuler avec notre dataset | Salsabil, Salma & Vincent | Pas fait |
+
