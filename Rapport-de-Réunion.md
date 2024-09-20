@@ -11,14 +11,14 @@ Vous trouverez ici tout les rapports de réunion qui on été rédigé.
   <summary><h2>Rapport de Réunion en interne</h2></summary> 
 
 <details>
-  <summary><strong>Réunion 9 Juillet 2024 à 14h00</strong></summary>
+  <summary><h3>Réunion 9 Juillet 2024 à 14h00</h3></summary>
 
 #### Clarifier la partie IA du projet :
 
 - refaire le data set
-- modèle d'ia avec data set en anglais déjà fonctionnel mais fonctionne en API => il faudrait le refaire en local ou alors en scrappant les photos images sur internet
+- modèle d'IA avec data set en anglais déjà fonctionnel mais fonctionne en API => il faudrait le refaire en local ou alors en scrappant les photos images sur internet
 
-maquette, ux, visuelle a penser
+maquette, UX, visuelle a penser
 Avoir un Power Point client préparé au fur et a mesure
 
 Remarque :
@@ -26,7 +26,7 @@ le travail d'organisation est à maintenir
 
 </details>
 <details>
-  <summary><strong>Réunion Jeudi 19 septembre 2024 à 14h00</strong></summary>
+  <summary><h3>Réunion Jeudi 19 septembre 2024 à 14h00</h3></summary>
 
 |   Résumé des tâches décrites à la précédente réunion   |   Responsable(s)   |   Statut   |
 |---|---|---|
