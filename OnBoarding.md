@@ -73,5 +73,5 @@ Le détail des contenus des rendus est présent dans le [gamma](https://gamma.ap
 
 ## Credentials
 
- - Compte google (DATASET-VIEWER - Google Drive) : esp.signit.drive@gmail.com | 2ykeGDmk1le0htyw
+ - Compte google (DATASET-VIEWER - Google Drive) : esp.signit.drive@gmail.com | Mot de passe fourni en interne
 
