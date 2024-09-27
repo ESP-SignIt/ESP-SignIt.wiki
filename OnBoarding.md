@@ -71,3 +71,7 @@ Le détail des contenus des rendus est présent dans le [gamma](https://gamma.ap
  - :date: Un follow-up tout les premiers mardi du mois 
  - 📄 Chaque follow-up donne lui aussi lieu à un rapport de réunion recensant l'ensemble des points abordés
 
+## Credentials
+
+ - Compte google (DATASET-VIEWER - Google Drive) : esp.signit.drive@gmail.com | 2ykeGDmk1le0htyw
+
