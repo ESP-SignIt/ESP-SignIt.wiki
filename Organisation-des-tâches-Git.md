@@ -103,14 +103,14 @@ La structure de nomination de branche doit être la suivante :
 
 Les règles de nomination de branche sont les suivantes :
 
-<type>: 
+\<type\>: 
 ```
 1. dev : Une nouvelle feature
 2. fix : fix d'un bug
 3. recherche : recherche / Veille
 4. docs : seulement des changement de documentation
 ```
-<ref-ticket>:
+\<ref-ticket\>:
 ```
 1. Référence du ticket crée via le Jira
 ```
