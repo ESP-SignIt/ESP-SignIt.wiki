@@ -58,6 +58,7 @@ Les mots clés ”DOIT” (“MUST”), “NE DOIT PAS” (“MUST NOT”), “R
 “PEUT” (“MAY”), et “FACULTATIF” (“OPTIONAL”) dans ce document doivent être interprétés
 comme décrit dans RFC 2119.
 
+```
 1. Les commits DOIT être préfixés par un type, qui consiste en un nom, feature, fix, etc.,
 suivi d’un côlon et d’un espace.
 2. Le type feature DOIT être utilisé lorsqu’un commit ajoute une nouvelle fonctionnalité à
@@ -86,7 +87,30 @@ références de publication et d’autres méta-informations.
 11.Des types autres que feature et fix PEUVENT être utilisés dans vos messages de
 commit.
 12.Tous les commits DOIVENT être rédigé en anglais.
+```
 
 source : [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#specification)
 
-liens vers le [unboarding kit](https://github.com/EpitechMscProPromo2025/T-ESP-800-project_esp800-56335-TLS-SignIt/wiki/OnBoarding)
+liens vers le [onboarding kit](https://github.com/EpitechMscProPromo2025/T-ESP-800-project_esp800-56335-TLS-SignIt/wiki/OnBoarding)
+
+## Norme de branche
+
+La structure de nomination de branche doit être la suivante :
+
+```
+<type>/<ref-ticket>
+```
+
+Les règles de nomination de branche sont les suivantes :
+
+<type> : 
+```
+1. dev : Une nouvelle feature
+2. fix : fix d'un bug
+3. recherche : recherche / Veille
+4. docs : seulement des changement de documentation
+```
+<ref-ticket>:
+```
+1. Référence du ticket crée via le Jira
+```
