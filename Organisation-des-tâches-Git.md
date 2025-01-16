@@ -103,7 +103,7 @@ La structure de nomination de branche doit être la suivante :
 
 Les règles de nomination de branche sont les suivantes :
 
-<type> : 
+<type>: 
 ```
 1. dev : Une nouvelle feature
 2. fix : fix d'un bug
