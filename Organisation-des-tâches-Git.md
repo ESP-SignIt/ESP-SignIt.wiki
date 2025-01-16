@@ -39,11 +39,25 @@ Utilisation de GitHub Project pour suivre le flux de travail des tâches :
     Fusionner les Pull Requests : Lorsqu'une pull request est approuvée et testée avec succès, fusionnez-la et déplacez la carte dans la colonne "Terminé".
 
 ## Norme de commit
+
+La spécification Conventional Commits est une convention légère appliquée aux messages de commit. Elle propose un ensemble simple de règles permettant de créer un historique de commits explicite, ce qui facilite l'écriture d'outils automatisés basés sur cet historique. Cette convention s'aligne avec [SemVer](http://semver.org/) en décrivant les fonctionnalités, corrections et changements majeurs consignés dans les messages de commit.
+
+La structure d’un message de commit doit être la suivante :
+
+```
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer(s)]
+```
+
 Les mots clés ”DOIT” (“MUST”), “NE DOIT PAS” (“MUST NOT”), “REQUIS”
 (“REQUIRED”), “NE DOIT” (“SHALL”), “NE DOIT PAS” (“SHALL NOT”), “NE DEVRAIT”
 (“SHOULD”), “NE DEVRAIT PAS” (“SHOULD NOT”), “RECOMMANDÉ” (“RECOMMENDED”),
 “PEUT” (“MAY”), et “FACULTATIF” (“OPTIONAL”) dans ce document doivent être interprétés
 comme décrit dans RFC 2119.
+
 1. Les commits DOIT être préfixés par un type, qui consiste en un nom, feature, fix, etc.,
 suivi d’un côlon et d’un espace.
 2. Le type feature DOIT être utilisé lorsqu’un commit ajoute une nouvelle fonctionnalité à
@@ -73,4 +87,6 @@ références de publication et d’autres méta-informations.
 commit.
 12.Tous les commits DOIVENT être rédigé en anglais.
 
-liens vers le unboarding kit : https://github.com/EpitechMscProPromo2025/T-ESP-800-project_esp800-56335-TLS-SignIt/wiki/OnBoarding
+source : [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#specification)
+
+liens vers le [unboarding kit](https://github.com/EpitechMscProPromo2025/T-ESP-800-project_esp800-56335-TLS-SignIt/wiki/OnBoarding)
