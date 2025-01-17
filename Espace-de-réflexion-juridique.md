@@ -28,7 +28,7 @@ Le traitement d'images vidéo contenant des personnes peut être soumis aux lois
 - Manque de transparence : Absence d’information claire à l’utilisateur.  
 - Amendes jusqu’à 20 millions d’euros ou 4 % du chiffre d’affaires annuel mondial.  
 
-**Risques :**  
+**Lien utile :**  
 - [Règlement général sur la protection des données (RGPD)](https://www.cnil.fr/fr/reglement-europeen-protection-donnees)
 
 **Mesures préventives :**  
@@ -51,6 +51,9 @@ L’utilisation d’outils open-source comme MediaPipe et d’algorithmes peut p
 - Conflits de brevets : Réclamation d’un tiers sur une technologie utilisée.  
 - Dépôt insuffisant des créations : Protection insuffisante des innovations développées.  
 
+**Lien utile :**  
+- [Code de la propriété intellectuelle, Articles L613-1 à L613-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042051270)
+
 **Mesures préventives :**  
 - Vérification de la compatibilité des licences.  
 - Recherche d’antériorité pour éviter les conflits de brevet.  
@@ -69,6 +72,9 @@ Le site signit.fr s'engage à respecter les normes d'accessibilité pour garanti
 **Risques :**  
 - Non-conformité aux lois sur l'accessibilité : Poursuites légales et actions en justice.  
 
+**Lien utile :**  
+- [Loi n° 2005-102 du 11 février 2005 : Loi sur l'égalité des droits des personnes handicapées](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000508956)
+
 **Mesures préventives :**  
 - Offrir un design épuré et accessible.  
 - Utiliser des couleurs différenciables quel que soit le type de daltonisme.  
@@ -85,7 +91,10 @@ Le site signit.fr s'engage à respecter les normes d'accessibilité pour garanti
 Des erreurs de traduction pourraient avoir des conséquences graves dans certains contextes (médical, juridique).  
 
 **Risques :**  
-- Poursuites pour négligence : Erreurs de traduction dans des contextes sensibles.  
+- Poursuites pour négligence : Erreurs de traduction dans des contextes sensibles. 
+
+**Lien utile :**  
+- [Directive 2000/31/CE sur le commerce électronique](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32000L0031) 
 
 **Mesures préventives :**  
 - Avertissement d’usage limité dans les CGU.  
@@ -103,9 +112,10 @@ L'utilisation d'images de personnes pour entraîner ou tester le système pourra
 
 **Risques :**  
 - Violation du droit à l'image : Utilisation non autorisée d'images personnelles.  
-
-**Sanctions potentielles :**  
 - Jusqu’à un an d’emprisonnement et 15 000 € d’amende pour publication sans consentement.  
+
+**Lien Utile :**  
+- [Règlement général sur la protection des données (RGPD), Articles 6 et 7](https://www.cnil.fr/fr/reglement-europeen-protection-donnees)
 
 **Mesures préventives :**  
 - Obtenir le consentement explicite des personnes avant toute utilisation de leur image.  
@@ -126,6 +136,9 @@ L'innovation technologique dans le domaine de l'IA doit respecter les droits de 
 - Perte de protection pour ses propres innovations.  
 - Risque de contentieux pour contrefaçon de brevet.  
 
+**Lien utile :**  
+- [Code de la propriété intellectuelle, Article L.611-1 et suivants](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018939962)
+
 **Mesures préventives :**  
 - Veille technologique et juridique régulière.  
 - Recherche d'antériorité approfondie avant tout développement.  
@@ -143,6 +156,9 @@ Certaines industries ou pays imposent des réglementations spécifiques pour l'u
 
 **Risques :**  
 - Non-conformité aux réglementations sectorielles : Amendes et sanctions potentielles.  
+
+**Lien utile :**  
+- [Loi Sapin II (n° 2016-1691 du 9 décembre 2016)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032396018)
 
 **Mesures préventives :**  
 - Audit de conformité régulier.  
