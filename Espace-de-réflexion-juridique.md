@@ -26,9 +26,10 @@ Le traitement d'images vidéo contenant des personnes peut être soumis aux lois
 **Risques :**  
 - Non-conformité au RGPD : Collecte excessive ou traitement illégal des données.  
 - Manque de transparence : Absence d’information claire à l’utilisateur.  
-
-**Sanctions potentielles :**  
 - Amendes jusqu’à 20 millions d’euros ou 4 % du chiffre d’affaires annuel mondial.  
+
+**Risques :**  
+[Règlement général sur la protection des données (RGPD)](https://www.cnil.fr/fr/reglement-europeen-protection-donnees)
 
 **Mesures préventives :**  
 - Limiter la collecte des données aux stricts besoins opérationnels.  
