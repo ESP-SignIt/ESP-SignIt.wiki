@@ -169,11 +169,11 @@ Certaines industries ou pays imposent des réglementations spécifiques pour l'u
 ## Bibliographie
 
 - **Protection des données personnelles :**  
-  - Loi n° 78-17 du 6 janvier 1978 : Loi Informatique et Libertés.  
-  - Règlement (UE) 2016/679 : RGPD.  
+  - [Loi n° 78-17 du 6 janvier 1978 : Loi Informatique et Libertés, modifiée par la loi n° 2018-493](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000508956) 
+  - [Règlement (UE) 2016/679 : Règlement Général sur la Protection des Données (RGPD)](https://www.cnil.fr/fr/reglement-europeen-protection-donnees)
   - *CNIL, SAN-2019-001* : Décision sur la conservation des données.  
 - **Propriété intellectuelle :**  
-  - Code de la propriété intellectuelle : Articles L613-1 à L613-7.  
+  - [Code de la propriété intellectuelle : Articles L613-1 à L613-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042051270)  
   - *Cour d’appel de Paris, 2018* : Jurisprudence sur la validité des brevets.  
 - **Accessibilité et non-discrimination :**  
   - Loi n° 2005-102 du 11 février 2005.  
