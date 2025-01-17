@@ -292,6 +292,30 @@ Préparer une Démo pour la KeyNote
 parler de qualité
 
 </details>
+
+<details>
+ <summary><h3>Réunion Keynote du Vendredi 6 Décembre 2024</h3></summary>
+
+1. Revoir T-LAW
+2. Recherche sur les brevets + traces des recherches
+3. Dépôt brevet -> protection droits d'auteur (pour nous protéger)
+4. Traducteur -> complémenter dataset (tout l'alphabet)
+5. Revoir périmètre du projet (faire périmètre clair et maj des docs)
+6. Maj des docs (périmètre projet, cahier des charges...)
+7. Ne pas oublier les tests (avec une trace des tests)
+8. Accessibilité de l'appli
+9. Doc générer auto pour le code
+10. Maj tickets attribution
+11. MAj rapport de réunion
+
+Prochain follow up : faire attention aux attributions des tickets (Daniel va check qui bosse sur quoi) 
+Dans la slide revoir pipeline (contexte semantique)
+
+</details>
+<details>
+ <summary><h3>Réunion Follow-Up du Vendredi 17 Janvier 2025 à 10:30</h3></summary>
+
+</details>
 </details>
 
 ***
