@@ -29,7 +29,7 @@ Le traitement d'images vidéo contenant des personnes peut être soumis aux lois
 - Amendes jusqu’à 20 millions d’euros ou 4 % du chiffre d’affaires annuel mondial.  
 
 **Risques :**  
-[Règlement général sur la protection des données (RGPD)](https://www.cnil.fr/fr/reglement-europeen-protection-donnees)
+- [Règlement général sur la protection des données (RGPD)](https://www.cnil.fr/fr/reglement-europeen-protection-donnees)
 
 **Mesures préventives :**  
 - Limiter la collecte des données aux stricts besoins opérationnels.  
