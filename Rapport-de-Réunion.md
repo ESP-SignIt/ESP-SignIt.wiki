@@ -312,8 +312,23 @@ Prochain follow up : faire attention aux attributions des tickets (Daniel va che
 Dans la slide revoir pipeline (contexte semantique)
 
 </details>
+
+
 <details>
- <summary><h3>Réunion Follow-Up du Vendredi 17 Janvier 2025 à 10:30</h3></summary>
+ <summary><h3>Réunion Follow-Up du Vendredi 17 Janvier 2025 de 14:26 jusqu'à 14:35</h3></summary>
+
+Bonne idée pour page web en vue mobile
+-> Gain de temps pour le dev
+
+et si le client veut absolument une app mobile => alors choisir d'autres feature a retirer
+
+Présentation d'une liste de feature qu'on peux retirer en fonction des coût etc...
+
+Cartouche cahier des charges a revoir
+
+Aspect qualité :
+-> Docs a jour -> voir les delta qu'il y a 
+Retrouver les nouveaux de qualité qui doit correspondre a ceux proposé en T8 
 
 </details>
 </details>
