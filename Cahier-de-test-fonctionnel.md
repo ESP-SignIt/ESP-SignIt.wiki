@@ -43,12 +43,6 @@ Vérifier que l'application de détection de langage des signes sur le site `dev
 - L'application doit fonctionner correctement dans différentes conditions d'éclairage.
 - L'interface utilisateur doit être intuitive et sans bugs.
 
-#### Rapport de Test :
-- **Date du Test** : [Date]
-- **Testeur** : [Nom du Testeur]
-- **Résultats** : [Résultats observés pour chaque cas de test]
-- **Commentaires** : [Commentaires supplémentaires ou problèmes rencontrés]
-
 ---
 
 Ce cahier de test fonctionnel permet de s'assurer que l'application de détection de langage des signes répond aux exigences de fiabilité et d'utilisabilité.
