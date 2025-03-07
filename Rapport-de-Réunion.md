@@ -331,6 +331,35 @@ Aspect qualité :
 Retrouver les nouveaux de qualité qui doit correspondre a ceux proposé en T8 
 
 </details>
+
+<details>
+<summary><h3>Réunion Follow-Up du Vendredi 7 Mars 2025 de 15:04 jusqu'à 15:38</h3></summary>
+Pédagogue : Guillaume Schmauch
+
+Pour une app mobile
+-> React native => rapide au début mais dés que c'est costaud ça devient bof vaut mieux du natif
+Plutot faire du natif
+    - Kotlin pour android
+    - Swift ui pour apple
+
+
+Voir qu'on a les fondement puis ajouter les feature dasn un second temps
+
+On est peut être un peu trop nombreux pour le projet
+
+Compléter le cahier de test + revoir plan qualité.
+Documentation du code à faire -> Plus qu'un README.md
+-> doc Utiliasteur (Tuto)
+
+Abattre le travail afin de prouver que le travail est fini pour montrer qu'il est possible d'élargir les scopes
+
+
+
+Prochain Follow-Up:
+Abattre les tickets pour faire preuve qu'on peux élargir le scope
+
+</details>
+
 </details>
 
 ***
