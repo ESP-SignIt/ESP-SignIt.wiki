@@ -32,7 +32,7 @@ Vérifier que l'application de détection de langage des signes sur le site `dev
 
 6. **Test de Réactivité**
    - **Étape** : Changer rapidement de signe et observer la réactivité de l'application.
-   - **Résultat attendu** : L'application doit détecter les changements de signe rapidement et avec précision.
+   - **Résultat attendu** : L'application doit détecter les changements de signe rapidement et avec précision (moins de 2 secondes).
 
 7. **Test de l'Interface Utilisateur**
    - **Étape** : Naviguer dans l'interface et vérifier que toutes les fonctionnalités sont accessibles et intuitives.
