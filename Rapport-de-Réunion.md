@@ -339,8 +339,9 @@ Pédagogue : Guillaume Schmauch
 Pour une app mobile
 -> React native => rapide au début mais dés que c'est costaud ça devient bof vaut mieux du natif
 Plutot faire du natif
-    - Kotlin pour android
-    - Swift ui pour apple
+
+- Kotlin pour android
+- Swift ui pour apple
 
 
 Voir qu'on a les fondement puis ajouter les feature dasn un second temps
