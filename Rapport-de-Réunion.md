@@ -545,6 +545,20 @@ Créer une page vierge destinée à être complétée par les nouveaux membres r
 <strong>Remarque :</strong>
 Il faut commencer à dev
 </details>
+
+<details>
+ <summary><h3>Réunion du 28 Février 2025 à 16h15</h3></summary>
+
+
+
+Front à optimiser + penser a une solutions de déploiement
+Doc à mettre à jour /=> doc utilisateur / différents documents sur github
+Commencer à faire une ébauche d'un plan de test (ensemble de vidéos d'une lettre de l'alphabet correctement signé en français)
+
+/!\
+OPTI du front
+/!\
+</details>
 </details>
 
 ***
